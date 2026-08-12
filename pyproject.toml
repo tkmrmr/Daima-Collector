@@ -1,0 +1,10 @@
+[project]
+name = "search-daima-collect"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "discordwebhook>=1.0.3",
+    "tweepy>=4.17.0",
+]
