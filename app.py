@@ -160,7 +160,7 @@ def main() -> None:
 
     # 新しいツイートがあればDiscordにリンクを投稿
     if new_call_tweet_ids:
-        for tweet_id in list(dict.fromkeys(new_call_tweet_ids)):
+        for tweet_id in sorted(set(new_call_tweet_ids)):
             post_to_discord(f"https://x.com/i/web/status/{tweet_id}")
 
     # DBの更新
